@@ -47,3 +47,25 @@ coverage/
 # Temporary folders
 tmp/
 temp/
+
+# MCP and Claude related files
+mcp.json
+.claude/
+
+# Large npm/package files
+**/node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+**/.output/
+
+# Development files
+**/.vscode/
+**/.idea/
+**/coverage/
